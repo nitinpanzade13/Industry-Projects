@@ -1,0 +1,85 @@
+import type { Product } from "./types"
+
+export const mockProducts: Product[] = [
+  {
+    id: "1",
+    name: "Premium Wireless Headphones",
+    description:
+      "High-quality wireless headphones with noise cancellation and premium sound quality. Perfect for music lovers and professionals.",
+    price: 299.99,
+    originalPrice: 399.99,
+    image: "/placeholder-e7tt3.png",
+    category: "Electronics",
+    inStock: true,
+    rating: 4.8,
+    reviewCount: 124,
+    features: ["Active Noise Cancellation", "30-hour Battery Life", "Premium Sound Quality", "Comfortable Fit"],
+  },
+  {
+    id: "2",
+    name: "Smart Fitness Watch",
+    description:
+      "Advanced fitness tracking with heart rate monitoring, GPS, and smartphone integration. Track your health goals effortlessly.",
+    price: 249.99,
+    image: "/modern-smart-fitness-watch-black-band.png",
+    category: "Electronics",
+    inStock: true,
+    rating: 4.6,
+    reviewCount: 89,
+    features: ["Heart Rate Monitor", "GPS Tracking", "Water Resistant", "Sleep Tracking"],
+  },
+  {
+    id: "3",
+    name: "Minimalist Desk Lamp",
+    description:
+      "Sleek and modern desk lamp with adjustable brightness and color temperature. Perfect for any workspace or study area.",
+    price: 89.99,
+    originalPrice: 119.99,
+    image: "/placeholder-6qriu.png",
+    category: "Home & Office",
+    inStock: true,
+    rating: 4.7,
+    reviewCount: 56,
+    features: ["Adjustable Brightness", "Color Temperature Control", "USB Charging Port", "Touch Controls"],
+  },
+  {
+    id: "4",
+    name: "Organic Cotton T-Shirt",
+    description: "Comfortable and sustainable organic cotton t-shirt. Soft, breathable, and perfect for everyday wear.",
+    price: 29.99,
+    image: "/organic-cotton-navy-tee.png",
+    category: "Clothing",
+    inStock: true,
+    rating: 4.5,
+    reviewCount: 203,
+    features: ["100% Organic Cotton", "Sustainable Production", "Comfortable Fit", "Machine Washable"],
+  },
+  {
+    id: "5",
+    name: "Professional Camera Lens",
+    description: "High-performance camera lens for professional photography. Sharp images with beautiful bokeh effect.",
+    price: 899.99,
+    image: "/placeholder-asdb3.png",
+    category: "Electronics",
+    inStock: false,
+    rating: 4.9,
+    reviewCount: 34,
+    features: ["Professional Grade", "Weather Sealed", "Image Stabilization", "Fast Autofocus"],
+  },
+  {
+    id: "6",
+    name: "Ergonomic Office Chair",
+    description:
+      "Premium ergonomic office chair with lumbar support and adjustable features. Designed for all-day comfort.",
+    price: 449.99,
+    originalPrice: 599.99,
+    image: "/ergonomic-black-mesh-chair.png",
+    category: "Home & Office",
+    inStock: true,
+    rating: 4.8,
+    reviewCount: 167,
+    features: ["Lumbar Support", "Adjustable Height", "Breathable Mesh", "5-Year Warranty"],
+  },
+]
+
+export const categories = ["All Products", "Electronics", "Home & Office", "Clothing", "Sports & Outdoors"]
